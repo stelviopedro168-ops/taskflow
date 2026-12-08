@@ -1,0 +1,14 @@
+Algoritmo adicionartarefa
+Variaveis:
+    nometarefa:TEXTO
+Inicio
+Escrever "Introduza o nome da tarefa:"
+Ler nometarefa
+Se nometarefa=""Então
+   Escrever "Erro:o nome é obrigatório."
+Senão
+    Adicionar nometarefa À lista tarefas
+    Escrever "tarefa adicionada com sucesso!"
+Fim Se
+
+Fim
