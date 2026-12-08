@@ -1,0 +1,29 @@
+Algoritmo concluirtarefa
+
+variáveis:
+   nome procurado:TEXTO
+   tarefaEncontrada:BOOLEANO
+   tarefa:registo
+Inicio
+
+Escrever"Qual tarefa pretende concluir?"
+Ler nomeprocurado
+
+tarefaEncontrada<- Falso
+
+Para cada tarefa na lista tarefas fazer 
+
+Se tarefa.nome=nomeprocurado Então 
+
+   tarefa.estado<- "Concluida"
+    tarefaEncontrada<- Verdadeiro
+
+  Escrever  "tarefa concluida com sucesso!"
+  Para repetição 
+Fim Se
+
+Fim para 
+
+Se tarefaEncontrada=Falso Então
+   Escrever "tarefa não encontrada."
+  Fim
